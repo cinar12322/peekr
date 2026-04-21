@@ -1,0 +1,23 @@
+# Binaries
+peekr
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Data & Config (local-only)
+data/tasks.json
+config.yaml
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
